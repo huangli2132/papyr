@@ -1,0 +1,49 @@
+[project]
+name = "papyr"
+version = "0.1.0"
+description = "Papyr — AI-powered literature review agent with multi-source paper search, Map-Reduce extraction, and NLI faithfulness verification"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Yuxi" }]
+keywords = ["literature-review", "agent", "langgraph", "nli", "academic-search"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "langgraph>=1.0.1",
+    "langchain>=1.2.0",
+    "langchain-core>=1.2.5",
+    "langchain-openai>=0.3.0",
+    "requests>=2.32",
+    "python-dotenv>=1.0",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.8",
+]
+web = [
+    "streamlit>=1.40",
+]
+
+[project.scripts]
+papyr = "papyr.agent:main"
+papyr-web = "papyr.web:main"
+
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

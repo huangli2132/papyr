@@ -11,6 +11,16 @@ AI 文献综述智能体。基于 LangGraph 的 11 节点流水线，多源论�
 搜索 → 提取(Map-Reduce) → 大纲 → 写作 → NLI验证 → 审稿 → 导出
 ```
 
+## 预览
+
+![侧边栏与工作流](screenshots/home.png)
+
+![输入面板与指标卡片](screenshots/metrics.png)
+
+![综述正文（段落式长文本）](screenshots/review-body.png)
+
+![NLI 忠实度验证面板](screenshots/nli-panel.png)
+
 ## 快速开始
 
 ```bash
